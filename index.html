@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>팅팅</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>팅팅</h1>
+
+    <div id="records">
+        <span class="record-title">CORNER RECORD</span>
+        <span id="record-list">아직 기록이 없습니다.</span>
+    </div>
+
+    <div class="led-board">
+        <canvas id="display" width="1000" height="500"></canvas>
+    </div>
+
+    <div class="boost-meter">
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+        <div class="boost-cell"></div>
+    </div>
+
+    <div class="buttons">
+        <button id="start-reset-button">START</button>
+        <button id="boost-button" disabled>BOOST</button>
+        <button id="direction-button" disabled>DIRECTION</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

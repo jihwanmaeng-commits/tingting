@@ -1,0 +1,133 @@
+
+body {
+    background-color: #5193af;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #8FA5FF;
+    font-size: 48px;
+}
+
+/* 기록 영역 */
+#records {
+    width: min(1000px, 94vw);
+    margin: 20px auto;
+    font-size: 20px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.record-title {
+    display: block;
+    color: #ffcc33;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+#record-list {
+    color: white;
+}
+
+/* LED 전광판 */
+.led-board {
+    width: min(1000px, 94vw);
+    margin: 40px auto;
+    background-color: black;
+    border: 12px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* 부스트 게이지 */
+.boost-meter {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    width: min(1000px, 94vw);
+    margin: -20px auto 25px;
+}
+
+.boost-cell {
+    flex: 1;
+    max-width: 70px;
+    height: 12px;
+    background-color: #242424;
+    border: 1px solid #666;
+    border-radius: 3px;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.boost-cell.active {
+    background-color: #ffcc33;
+    box-shadow: 0 0 8px #ffcc33;
+}
+
+/* 버튼 영역 */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.buttons button {
+    padding: 12px 35px;
+    background-color: #333;
+    color: white;
+    border: 2px solid #777;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buttons button:hover:not(:disabled) {
+    background-color: #555;
+}
+
+.buttons button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* START / RESET 버튼 */
+#start-reset-button {
+    border-color: #75e6a1;
+    color: #75e6a1;
+}
+
+#start-reset-button:hover:not(:disabled) {
+    background-color: #294d39;
+}
+
+/* BOOST 버튼 */
+#boost-button {
+    border-color: #ffcc33;
+    color: #ffcc33;
+}
+
+#boost-button:hover:not(:disabled) {
+    background-color: #55451f;
+}
+
+/* DIRECTION 버튼 */
+#direction-button {
+    border-color: #8FA5FF;
+    color: #8FA5FF;
+}
+
+#direction-button:hover:not(:disabled) {
+    background-color: #343d60;
+}
